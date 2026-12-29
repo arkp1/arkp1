@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+  <title id="title">Toolkit</title>
+  <desc id="desc">Technologies Praneet works with across interfaces, backend and mobile, and data and infrastructure.</desc>
+  <defs><clipPath id="wscr"><rect width="1200" height="236" rx="18"/></clipPath></defs>
+  <g clip-path="url(#wscr)">
+    <rect width="1200" height="236" fill="#171614"/>
+    <text x="48" y="54" fill="#857F74" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4">TOOLKIT</text>
+    <line x1="48" y1="74" x2="1152" y2="74" stroke="#2A2823" stroke-width="1"/>
+    <line x1="420" y1="98" x2="420" y2="196" stroke="#2A2823" stroke-width="1"/>
+    <line x1="800" y1="98" x2="800" y2="196" stroke="#2A2823" stroke-width="1"/>
+
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="48" y="122" fill="#F2EFE9" font-size="18" font-weight="600">Interfaces</text>
+      <text x="48" y="156" fill="#B6B0A4" font-size="15.5">React, Next.js, TypeScript,</text>
+      <text x="48" y="180" fill="#B6B0A4" font-size="15.5">JavaScript, Tailwind, HTML/CSS, Figma</text>
+
+      <text x="456" y="122" fill="#F2EFE9" font-size="18" font-weight="600">Backend &amp; Mobile</text>
+      <text x="456" y="156" fill="#B6B0A4" font-size="15.5">Node.js, Express, React Native,</text>
+      <text x="456" y="180" fill="#B6B0A4" font-size="15.5">Java, Spring Boot, Python, C++</text>
+
+      <text x="836" y="122" fill="#F2EFE9" font-size="18" font-weight="600">Data &amp; Infra</text>
+      <text x="836" y="156" fill="#B6B0A4" font-size="15.5">PostgreSQL, MongoDB, MySQL,</text>
+      <text x="836" y="180" fill="#B6B0A4" font-size="15.5">SQLite, Docker, ChromaDB</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="17.25" fill="none" stroke="#34322C" stroke-width="1.2"/>
+</svg>

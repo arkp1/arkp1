@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="264" viewBox="0 0 588 264" role="img" aria-labelledby="title desc">
+  <title id="title">Paperclip: Android · Local-first</title>
+  <desc id="desc">A private, offline library for links with a serif distraction-free reader.</desc>
+  <defs><clipPath id="wsp"><rect width="588" height="264" rx="16"/></clipPath></defs>
+  <g clip-path="url(#wsp)">
+    <rect width="588" height="264" fill="#F8F6F1"/>
+    <g transform="translate(36 32)">
+      <rect width="58" height="58" rx="15" fill="#1C1B19"/>
+      <text x="29" y="38" fill="#F8F6F1" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="24" font-style="italic" font-weight="700" text-anchor="middle">Aa</text>
+      <circle cx="46" cy="14" r="4" fill="#C4623F"/>
+    </g>
+    <text x="552" y="54" fill="#827D74" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="end">Android · Local-first</text>
+    <text x="36" y="130" fill="#1C1B19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="650" letter-spacing="-0.6">Paperclip</text>
+    <text x="36" y="162" fill="#545049" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">A private, offline library for links</text>
+    <text x="36" y="186" fill="#545049" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">with a serif distraction-free reader.</text>
+    <line x1="36" y1="214" x2="552" y2="214" stroke="#E9E5DC" stroke-width="1"/>
+    <text x="36" y="241" fill="#827D74" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">EXPO · REACT NATIVE · SQLITE</text>
+    <text x="534" y="241" fill="#1C1B19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end">Repo</text>
+    <path d="M542 240.5L550.5 232M544.5 232H550.5V237.9" fill="none" stroke="#C4623F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="0.75" y="0.75" width="586.5" height="262.5" rx="15.25" fill="none" stroke="#DFDAD0" stroke-width="1.2"/>
+</svg>
