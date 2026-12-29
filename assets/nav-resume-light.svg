@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="46" viewBox="0 0 196 46" role="img" aria-label="Resume / CV">
+  <rect x="0.6" y="0.6" width="194.8" height="44.8" rx="10" fill="#F8F6F1" stroke="#D4CFC4" stroke-width="1.2"/>
+  <text x="20" y="28" fill="#1C1B19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Resume / CV</text>
+  <path d="M168 27.5L177 18.5M170.7 18.5H177V24.8" fill="none" stroke="#827D74" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

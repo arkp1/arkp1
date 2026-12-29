@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="110" viewBox="0 0 720 110" role="img" aria-label="HTTP Server: Custom HTTP/1.1 server written from raw sockets.">
+  <rect x="0.75" y="0.75" width="718.5" height="108.5" rx="14" fill="#EFECE4" stroke="#DFDAD0" stroke-width="1.2"/>
+  <text x="32" y="45" fill="#1C1B19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="650">HTTP Server</text>
+  <text x="656" y="44" fill="#1C1B19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="end">Repo</text>
+  <path d="M668 43L679 32M671.3 32H679V39.7" fill="none" stroke="#C4623F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="81" fill="#545049" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5">Custom HTTP/1.1 server written from raw sockets.</text>
+  <text x="688" y="81" fill="#827D74" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" text-anchor="end">C++ · TCP/IP</text>
+</svg>
