@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" role="img" aria-label="Recomposer: Cache-based recommendation system in Docker.">
-  <rect x="0.6" y="0.6" width="1198.8" height="60.8" rx="12" fill="#EFECE4" stroke="#DFDAD0" stroke-width="1"/>
-  <text x="32" y="37" fill="#1C1B19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Recomposer</text>
-  <text x="272" y="36.5" fill="#545049" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">Cache-based recommendation system in Docker.</text>
-  <text x="1032" y="36" fill="#827D74" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8" text-anchor="end">PYTHON · DOCKER</text>
-  <text x="1146" y="36" fill="#1C1B19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end">Repo</text>
-  <path d="M1156 35.5L1164.5 27M1158.5 27H1164.5V33.0" fill="none" stroke="#C4623F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
